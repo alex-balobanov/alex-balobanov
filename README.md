@@ -1,5 +1,3 @@
-# Alex Balobanov
-
 Software engineer. I build apps and the systems behind them.
 
 **What I'm working on**
